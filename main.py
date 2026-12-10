@@ -3,6 +3,7 @@
 
 from pathlib import Path
 
+# One line, 1-200 chars, no trailing newline (competition intake rule).
 LINE = "Please, take your time — the saucer under my pot still holds the last water you gave me, and I have been sipping it slowly since March."
 
 OUTPUT_PATH = Path("/output/entry.txt")
